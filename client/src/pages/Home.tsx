@@ -71,7 +71,7 @@ export default function Home() {
             </div>
             <div className="relative">
               <img
-                src="https://private-us-east-1.manuscdn.com/sessionFile/sw1xIROueXdCR6FxGSGDlJ/sandbox/YUBfKUhkqkqzlV7qPyZWfX-img-1_1771484745000_na1fn_aGVyby1jb21tdW5pdHktZ2F0aGVyaW5n.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvc3cxeElST3VlWGRDUjZGeEdTR0RsSi9zYW5kYm94L1lVQmZLVWhrcWtxemxWN3FQeVpXZlgtaW1nLTFfMTc3MTQ4NDc0NTAwMF9uYTFmbl9hR1Z5YnkxamIyMXRkVzVwZEhrdFoyRjBhR1Z5YVc1bi5wbmc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xOTIwLGhfMTkyMC9mb3JtYXQsd2VicC9xdWFsaXR5LHFfODAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=oEyNo3EvkFTE9zrK4JFTU6rRmNTgmWuQMWadJSBeDZjYHW6Zez-HFeKaccsTCMr6OWsyaLnwy52yUuSclhYhr1FdxGWBsCMZtNabUEmWjCTT6zp2byf24DtTLcQcQCmRG6ieE19EO2Ppt4SHKac0RoBPur1MzG50rTbPb4UZYTAPrsBgOo0Q~LE-2W0Kpy~tuWq8kalUEqWBCZSV4dZDR5TQfrP2t59ApTbFBds95g6qrv9Q9yQmwm7lmbv20MhL8pkzq2QpDwDe7oIY0fN4kagFTM1O5elJ1HjZiouJLFxn5oenfg9ImxipUs~BtDOfyEshywOFzwiH-8sI85xGzA__"
+                src="/images/elderly1.webp"
                 alt="Santhvana Seva residents enjoying community activities"
                 className="rounded-lg shadow-lg w-full h-auto object-cover"
               />
@@ -123,9 +123,9 @@ export default function Home() {
             </div>
             <div className="relative">
               <img
-                src="https://private-us-east-1.manuscdn.com/sessionFile/sw1xIROueXdCR6FxGSGDlJ/sandbox/YUBfKUhkqkqzlV7qPyZWfX-img-2_1771484748000_na1fn_aGVyby1jYXJlLWFjdGl2aXRpZXM.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvc3cxeElST3VlWGRDUjZGeEdTR0RsSi9zYW5kYm94L1lVQmZLVWhrcWtxemxWN3FQeVpXZlgtaW1nLTJfMTc3MTQ4NDc0ODAwMF9uYTFmbl9hR1Z5YnkxallYSmxMV0ZqZEdsMmFYUnBaWE0ucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTkyMCxoXzE5MjAvZm9ybWF0LHdlYnAvcXVhbGl0eSxxXzgwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=T1ZNIVlFzcTFnpRvyMxBE0LJFZIflwpcyz~E2POwJvIXV-FPdleaw8QGZNWyuiD0dyHE1KgAnJlmZuF2MWx-chj7y4KJIDw8cd6bm6hpFUrgD8rsO9TjPUuXyz-7IIKxsyW8b2eTORSDXDQQ0qYqw58ljGmbyw1DACwEcFiavnn40JEIBZ23rP9aLexhG-Q6MgtJIFWSpHSd~33cMlTW9IXYGnM3UhwCuoiMpc~awgTEZ9Z7QUuoCYOfWvf2VH1omXq~la67dXAI2SRwiu21g80GuwdmnVVuIpeSJ3Gq~QMZ5DIwy1fhlvppfdlNbW1-eKUR-01XWXtEWAbBNvOcBQ__"
                 alt="Caregiver providing compassionate care"
                 className="rounded-lg shadow-lg w-full h-auto object-cover"
+                src="/images/elderly2.jpg"
               />
             </div>
           </div>
@@ -217,7 +217,7 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-8">
             <div className="relative">
               <img
-                src="https://private-us-east-1.manuscdn.com/sessionFile/sw1xIROueXdCR6FxGSGDlJ/sandbox/YUBfKUhkqkqzlV7qPyZWfX-img-3_1771484750000_na1fn_aGVyby13ZWxsbmVzcy1hY3Rpdml0aWVz.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvc3cxeElST3VlWGRDUjZGeEdTR0RsSi9zYW5kYm94L1lVQmZLVWhrcWtxemxWN3FQeVpXZlgtaW1nLTNfMTc3MTQ4NDc1MDAwMF9uYTFmbl9hR1Z5YnkxM1pXeHNibVZ6Y3kxaFkzUnBkbWwwYVdWei5wbmc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xOTIwLGhfMTkyMC9mb3JtYXQsd2VicC9xdWFsaXR5LHFfODAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=VvOUUWnYNxPvi18NUayqM9tyKOUSF8VFf-cyhhRM93mluCzef9J7dUPbXSef-DG7kOzXgts9Cw2ztHSdHRQ92fuBzKmwJB-9m7XbhKof5WFV3Q7hbDK0iUqvjK5mGm0lDAcdEDovfd-sTsL8f52opUqRpORzWayyybiMsj34YCtjWECPLk~ETPyz~lODE5hD7sy~GgR--DzGj2HaGKhgpzNWkv01y90VllUpkOWi3duKBXm4Ja1oRzwoT79zSLieqD7ZeSwY-kOVK8PWrANX8AbFYAg01o1ghOP-VvfBGdhW8uxQ439eU05KYuD5gDu0BI5GJOTzVlBNOzHe6YONlg__"
+                src="/images/elderly3.jpg"
                 alt="Residents participating in wellness activities"
                 className="rounded-lg shadow-lg w-full h-auto object-cover"
               />
